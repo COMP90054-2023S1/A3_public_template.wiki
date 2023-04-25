@@ -1,1 +1,1 @@
-[home](wiki-template/Home)
+[home](wiki-template/Home.md)
